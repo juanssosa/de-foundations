@@ -7,3 +7,9 @@ __pycache__/
 
 # Secretos
 .env
+
+# Datos extraídos (se regeneran corriendo los extractores)
+data/raw/
+
+# Datos extraídos (se regeneran con los extractores)
+data/raw/
